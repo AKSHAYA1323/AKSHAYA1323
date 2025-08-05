@@ -1,16 +1,20 @@
-## Hi there 👋
+# नमस्ते 🙏 I'm Akshaya!
 
-<!--
-**AKSHAYA1323/AKSHAYA1323** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Student | Specialization in AI/ML  
+🌱 Currently learning: Open Source Development, Python, React  
+🚀 Passionate about building impactful tech products with clean code and meaningful design  
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- Languages: Python, C++, JavaScript,Java
+- Frameworks: React, Node.js
+- ML Tools: NumPy, Pandas
+- Tools: Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Currently Working On
+- AI/ML-based projects for real-world problem solving
+- Improving my development workflow and contribution habits
+
+## 📫 How to reach me
+- [LinkedIn](https://www.linkedin.com/in/bonu-akshaya/)  
+- [Email](mailto:akshayaake13@gmail.com)
+
